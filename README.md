@@ -1,6 +1,6 @@
  <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/akwnc">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:050505,50:101827,100:071d35&text=SOFTWARE%20ENGINEERING&fontColor=ffffff&fontSize=34&fontAlignY=45&desc=Building%20systems%20beyond%20the%20ordinary&descSize=13&descAlignY=67&animation=fadeIn" />
 </a>
 
