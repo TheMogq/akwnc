@@ -1,8 +1,6 @@
  <div align="center">
 
-<a href="https://github.com/akwnc">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:050505,50:101827,100:071d35&text=SOFTWARE%20ENGINEERING&fontColor=ffffff&fontSize=34&fontAlignY=45&desc=Building%20systems%20beyond%20the%20ordinary&descSize=13&descAlignY=67&animation=fadeIn" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:080c14,50:101d32,100:071d35&text=SOFTWARE%20ENGINEER&fontSize=38&fontColor=ffffff&fontAlignY=43&desc=Building%20what%20doesn't%20exist%20yet.&descSize=15&descColor=8ba9d6&descAlignY=65" />
 
 <br/>
 
@@ -10,28 +8,31 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-SYSTEMS%20%26%20PERFORMANCE-0d1117?style=for-the-badge&labelColor=0d1117&color=2563eb" />
-<img src="https://img.shields.io/badge/STATUS-BUILDING-0d1117?style=for-the-badge&labelColor=0d1117&color=238636" />
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/STATUS-BUILDING-101d32?style=for-the-badge&logo=rocket&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/FOCUS-ENGINEERING-101d32?style=for-the-badge&logo=code&logoColor=58A6FF" />
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=2563eb" width="100%" />
+---
 
 <div align="center">
 
-### ABOUT
+## ABOUT ME
 
-**Engineering ideas into scalable software.**
+**Turning ambitious ideas into engineered products.**
 
-Interested in low-level systems, real-time communication, high-performance applications and building products from the ground up.
+Software engineer passionate about building high-performance applications, scalable systems, and real-time communication infrastructure.
+
+I enjoy working across the entire stack — from low-level engineering to polished user experiences.
 
 </div>
 
-<br/>
+---
 
-## <img src="https://img.shields.io/badge/01-PROJECTS-161b22?style=flat-square" />
+## FEATURED PROJECTS
 
 <table>
 <tr>
@@ -39,42 +40,56 @@ Interested in low-level systems, real-time communication, high-performance appli
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/PROJECT-01-2563eb?style=for-the-badge" />
+<img src="https://img.shields.io/badge/01-CHADRIX-2563eb?style=for-the-badge" />
 
-### CHADRIX
+<br/><br/>
 
-<img src="https://img.shields.io/badge/COMMUNICATION-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/REAL--TIME-111827?style=flat-square" />
-
-A next-generation communication platform built around communities, voice, video and real-time interaction.
+<img src="https://img.shields.io/badge/REAL--TIME%20COMMUNICATION-101d32?style=flat-square" />
 
 </div>
+
+A next-generation communication platform designed around communities, voice, video, and real-time interaction.
+
+**Focus**
+
+- Real-time communication
+- Scalable infrastructure
+- Community systems
+- Voice & video
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/PROJECT-02-7c3aed?style=for-the-badge" />
+<img src="https://img.shields.io/badge/02-LIVECTLR-7c3aed?style=for-the-badge" />
 
-### LIVECTLR
+<br/><br/>
 
-<img src="https://img.shields.io/badge/MEDIA%20INFRASTRUCTURE-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/LOW%20LATENCY-111827?style=flat-square" />
-
-Independent real-time media infrastructure focused on performance, efficiency and high-quality communication.
+<img src="https://img.shields.io/badge/MEDIA%20INFRASTRUCTURE-101d32?style=flat-square" />
 
 </div>
+
+An independent real-time media infrastructure project focused on performance, efficiency, and low-latency communication.
+
+**Focus**
+
+- Media processing
+- Network optimization
+- Low latency
+- High-performance systems
 
 </td>
 </tr>
 </table>
 
-## <img src="https://img.shields.io/badge/02-TECHNOLOGIES-161b22?style=flat-square" />
+---
+
+## TECHNOLOGY STACK
 
 <div align="center">
 
-### LANGUAGES
+### PROGRAMMING LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=cs,cpp,rust,js,ts,python,java,kotlin&perline=8" />
 
@@ -92,38 +107,33 @@ Independent real-time media infrastructure focused on performance, efficiency an
 
 </div>
 
-## <img src="https://img.shields.io/badge/03-GITHUB%20ANALYTICS-161b22?style=flat-square" />
+---
+
+## WHAT I ENJOY BUILDING
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+<img src="https://img.shields.io/badge/⚡-High%20Performance%20Systems-101d32?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🌐-Distributed%20Architecture-101d32?style=for-the-badge" />
 
 <br/><br/>
 
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true&background=0d1117" />
-
-</div>
-
-## <img src="https://img.shields.io/badge/04-ACTIVITY-161b22?style=flat-square" />
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=58a6ff&line=2563eb&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img src="https://img.shields.io/badge/🎙️-Real--Time%20Communication-101d32?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🧠-Low--Level%20Engineering-101d32?style=for-the-badge" />
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<img src="https://img.shields.io/badge/🎮-Game%20Development-101d32?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🚀-Scalable%20Applications-101d32?style=for-the-badge" />
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:071d35,100:050505&section=footer" width="100%" />
+---
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/BUILT%20WITH-PASSION-111827?style=flat-square" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:071d35,100:080c14&section=footer&text=BUILD.%20IMPROVE.%20REPEAT.&fontSize=23&fontColor=ffffff&fontAlignY=55" width="100%" />
+
+<sub>Designed with passion. Engineered with purpose.</sub>
 
 </div>
