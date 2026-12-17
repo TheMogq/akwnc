@@ -1,119 +1,129 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=ARDA&fontSize=80&color=0:0f172a,100:2563eb&stroke=3b82f6&fontColor=ffffff&animation=fadeIn&fontAlignY=55&desc=SOFTWARE%20ENGINEER%20%7C%20SYSTEMS%20BUILDER&descAlignY=75&descSize=15" width="100%" />
+<a href="https://github.com/YOUR_USERNAME">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:050505,50:101827,100:071d35&text=SOFTWARE%20ENGINEERING&fontColor=ffffff&fontSize=34&fontAlignY=45&desc=Building%20systems%20beyond%20the%20ordinary&descSize=13&descAlignY=67&animation=fadeIn" />
+</a>
 
 <br/>
 
-### Building ideas into reality.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Development;Systems+Engineering;Real-Time+Communication;Performance+%26+Scalability" />
 
-*Software Engineer focused on performance, architecture, and engineering.*
+<br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/YOUR_USERNAME)
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=2563eb&label=PROFILE+VIEWS)](https://github.com/YOUR_USERNAME)
+<img src="https://img.shields.io/badge/FOCUS-SYSTEMS%20%26%20PERFORMANCE-0d1117?style=for-the-badge&labelColor=0d1117&color=2563eb" />
+<img src="https://img.shields.io/badge/STATUS-BUILDING-0d1117?style=for-the-badge&labelColor=0d1117&color=238636" />
 
 </div>
 
----
+<br/>
 
-## `01 / ABOUT ME`
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=2563eb" width="100%" />
 
-```rust
-struct Developer {
-    name: &'static str,
-    role: &'static str,
-    interests: Vec<&'static str>,
-    philosophy: &'static str,
-}
+<div align="center">
 
-let arda = Developer {
-    name: "Arda",
-    role: "Software Engineer",
-    interests: vec![
-        "Systems Engineering",
-        "Real-Time Communication",
-        "High Performance Computing",
-        "Full-Stack Development",
-        "Game Development",
-    ],
-    philosophy: "Build things that matter.",
-};
-```
+### ABOUT
 
-I enjoy engineering software from the ground up, understanding how things work beneath the surface, and turning complex ideas into reliable products.
+**Engineering ideas into scalable software.**
 
-## `02 / CURRENT PROJECTS`
+Interested in low-level systems, real-time communication, high-performance applications and building products from the ground up.
+
+</div>
+
+<br/>
+
+## <img src="https://img.shields.io/badge/01-PROJECTS-161b22?style=flat-square" />
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 Chadrix
+<div align="center">
 
-A next-generation communication platform focused on communities, real-time interaction, and performance.
+<img src="https://img.shields.io/badge/PROJECT-01-2563eb?style=for-the-badge" />
 
-**Focus:** Scalable architecture · Voice · Video · Community systems
+### CHADRIX
+
+<img src="https://img.shields.io/badge/COMMUNICATION-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/REAL--TIME-111827?style=flat-square" />
+
+A next-generation communication platform built around communities, voice, video and real-time interaction.
+
+</div>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚡ livectlr
+<div align="center">
 
-An independent real-time media infrastructure project.
+<img src="https://img.shields.io/badge/PROJECT-02-7c3aed?style=for-the-badge" />
 
-**Focus:** Low latency · Media processing · WebRTC · Network optimization
+### LIVECTLR
+
+<img src="https://img.shields.io/badge/MEDIA%20INFRASTRUCTURE-111827?style=flat-square" />
+<img src="https://img.shields.io/badge/LOW%20LATENCY-111827?style=flat-square" />
+
+Independent real-time media infrastructure focused on performance, efficiency and high-quality communication.
+
+</div>
 
 </td>
 </tr>
 </table>
 
-## `03 / TECH STACK`
-
-**Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=cs,cpp,rust,js,ts,python,java,kotlin" />
-</p>
-
-**Frameworks & Development**
-
-<p>
-<img src="https://skillicons.dev/icons?i=vue,nuxt,nodejs,html,css,unity,unreal" />
-</p>
-
-**Infrastructure & Tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,docker,linux,git,github,redis,vscode" />
-</p>
-
-## `04 / GITHUB ANALYTICS`
+## <img src="https://img.shields.io/badge/02-TECHNOLOGIES-161b22?style=flat-square" />
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+### LANGUAGES
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+<img src="https://skillicons.dev/icons?i=cs,cpp,rust,js,ts,python,java,kotlin&perline=8" />
+
+<br/><br/>
+
+### FRAMEWORKS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=vue,nuxt,nodejs,unity,unreal,html,css&perline=7" />
+
+<br/><br/>
+
+### DATABASES & TOOLS
+
+<img src="https://skillicons.dev/icons?i=postgres,redis,docker,linux,git,github,vscode&perline=7" />
+
+</div>
+
+## <img src="https://img.shields.io/badge/03-GITHUB%20ANALYTICS-161b22?style=flat-square" />
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+
+<br/><br/>
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true&background=0d1117" />
+
+</div>
+
+## <img src="https://img.shields.io/badge/04-ACTIVITY-161b22?style=flat-square" />
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=58a6ff&line=2563eb&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
 
 <br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117" />
-
-</div>
-
-## `05 / CONTRIBUTION GRAPH`
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:071d35,100:050505&section=footer" width="100%" />
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=58a6ff&line=2563eb&point=ffffff&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### Building today. Engineering tomorrow.
-
-<sub>Designed with passion. Built with code.</sub>
+<img src="https://img.shields.io/badge/BUILT%20WITH-PASSION-111827?style=flat-square" />
 
 </div>
